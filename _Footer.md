@@ -1,0 +1,1 @@
+Isn't the footer cool if you think its cool
